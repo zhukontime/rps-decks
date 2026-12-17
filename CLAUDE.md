@@ -4,7 +4,7 @@ Work in this repo is driven by Matt Pocock's `mattpocock-skills` plugin (`implem
 
 ### Issue tracker
 
-Issues are tracked in GitHub Issues on Career200/rps-decks, using the `gh` CLI. See `docs/agents/issue-tracker.md`.
+Issues are tracked in GitHub Issues on zhukontime/rps-decks, using the `gh` CLI. See `docs/agents/issue-tracker.md`.
 
 ### Triage labels
 
